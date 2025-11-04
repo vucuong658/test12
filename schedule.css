@@ -5,13 +5,15 @@ body {
   background: linear-gradient(180deg, #0b0b0c, #4c4c4c);
   color: #fff;
   font-family: 'Poppins', sans-serif;
-  padding-top: 200px; /* giống menu.css */
+  padding-top: 200px;
+  /* giống index.css */
 }
 
 /* === CONTAINER & CARD === */
 main.container {
   width: 100%;
-  max-width: none; /* bỏ giới hạn ngang */
+  max-width: none;
+  /* bỏ giới hạn ngang */
   margin: 0;
   padding: 0;
 }
@@ -184,24 +186,43 @@ main.container {
   text-align: center;
   padding: 18px 0;
 }
+
 /* === SECTION TITLE === */
 .section-block h2 {
   font-size: 1.4rem;
   font-weight: 700;
   margin-bottom: 6px;
-  color: #fefefe; /* 🔴 Màu đỏ thương hiệu UTC Cinema */
+  color: #fefefe;
+  /* 🔴 Màu đỏ thương hiệu UTC Cinema */
   text-transform: uppercase;
   letter-spacing: 0.5px;
 }
 
 .sub {
-  color: #ccc; /* xám nhẹ, dễ đọc trên nền tối */
+  color: #ccc;
+  /* xám nhẹ, dễ đọc trên nền tối */
   font-size: 0.95rem;
   font-weight: 400;
 }
+
 .sub span {
-  color: #ffffff; /* màu vàng nổi bật cho ngày hệ thống */
+  color: #ffffff;
+  /* màu vàng nổi bật cho ngày hệ thống */
   font-weight: 600;
 }
 
+/* --- FIX: Không cho phần Định dạng & Loại phim bị đẩy lên --- */
+.filters .filters-row {
+  align-items: flex-start;
+  /* Giữ chiều cao đồng đều */
+}
 
+.filters .filter-group.small {
+  margin-top: 8px;
+  /* Tạo khoảng cách nhẹ bên dưới */
+}
+
+.filters {
+  min-height: 120px;
+  /* Cố định chiều cao tối thiểu */
+}

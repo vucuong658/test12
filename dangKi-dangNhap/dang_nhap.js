@@ -28,7 +28,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 // 💡 NÂNG CAO: Lưu trạng thái đăng nhập vào sessionStorage
                 // sessionStorage sẽ tự xóa khi người dùng đóng trình duyệt
                 sessionStorage.setItem('loggedInUser', JSON.stringify(foundUser));
-                window.location.href = "../menu.html";
+                window.location.href = "../index.html";
 
             } else {
                 // sai

@@ -1,203 +1,177 @@
 <!DOCTYPE html>
 <html lang="vi">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>UTC Cinema - Wicked: Phần 2</title>
 
-    <!-- Bootstrap & Font Awesome -->
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
-    />
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UTC Cinema - Wicked: Phần 2</title>
 
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="detail.css" />
-  </head>
+  <!-- Bootstrap & Font Awesome -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
 
-  <body>
-    <!-- HEADER -->
-    <header class="container-fluid p-0">
-      <div class="top-bar">
-        <div class="header-right">
-          <a href="/dangKi-dangNhap/dang_nhap.html">Đăng nhập</a>
-          <span>|</span>
-          <a href="/dangKi-dangNhap/dang_ki.html">Đăng ký</a>
-        </div>
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="detail.css" />
+</head>
 
-        <div class="header-left container d-flex align-items-center py-2">
-          <div class="d-flex align-items-center gap-3">
-            <a href="/menu.html">
-              <img
-                id="logo"
-                src="/New folder/utc-removebg-preview.png"
-                alt="logo"
-              />
-            </a>
-            <span class="cinema-name">UTC Cinema</span>
-          </div>
-
-          <nav class="menu d-flex align-items-center gap-3 ms-auto">
-            <a href="/menu.html"><i class="fas fa-home"></i> Trang chủ</a>
-            <a href="/gia_ve/giave.html"
-              ><i class="fas fa-ticket-alt"></i> Giá vé</a
-            >
-            <a href="/khuyen_mai/khuyen_mai_page.html"
-              ><i class="fas fa-gift"></i> Ưu đãi</a
-            >
-            <a href="/lienHe/lien_he.html"
-              ><i class="fas fa-star"></i> Liên hệ</a
-            >
-            <a href="/dangKi-dangNhap/dang_ki.html"
-              ><i class="fas fa-user"></i> Thành viên</a
-            >
-            <a href="/schedule.html"
-              ><i class="fas fa-calendar-alt"></i> Lịch chiếu</a
-            >
-          </nav>
-        </div>
+<body>
+  <!-- HEADER -->
+  <header class="container-fluid p-0">
+    <div class="top-bar">
+      <div class="header-right">
+        <a href="/dangKi-dangNhap/dang_nhap.html">Đăng nhập</a>
+        <span>|</span>
+        <a href="/dangKi-dangNhap/dang_ki.html">Đăng ký</a>
       </div>
-    </header>
 
-    <!-- MOVIE DETAIL -->
-    <section class="movie-detail">
-      <div class="detail-container">
-        <div class="detail-grid">
-          <!-- LEFT COLUMN -->
-          <div class="poster-column">
-            <div
-              class="poster-large-section"
-              id="poster-area"
-              data-trailer-url="https://www.youtube.com/embed/R2Xubj7lazE?si=rkivmJuqiPTts_kd"
-            >
-              <img src="/New folder/wicked.jpg" alt="Wicked Poster" />
-              <div class="play-overlay">
-                <div class="play-button">
-                  <i class="fas fa-play"></i>
-                </div>
+      <div class="header-left container d-flex align-items-center py-2">
+        <div class="d-flex align-items-center gap-3">
+          <a href="/index.html">
+            <img id="logo" src="/New folder/utc-removebg-preview.png" alt="logo" />
+          </a>
+          <span class="cinema-name">UTC Cinema</span>
+        </div>
+
+        <nav class="menu d-flex align-items-center gap-3 ms-auto">
+          <a href="/index.html"><i class="fas fa-home"></i> Trang chủ</a>
+          <a href="/gia_ve/giave.html"><i class="fas fa-ticket-alt"></i> Giá vé</a>
+          <a href="/khuyen_mai/khuyen_mai_page.html"><i class="fas fa-gift"></i> Ưu đãi</a>
+          <a href="/lienHe/lien_he.html"><i class="fas fa-star"></i> Liên hệ</a>
+          <a href="/dangKi-dangNhap/dang_ki.html"><i class="fas fa-user"></i> Thành viên</a>
+          <a href="/schedule.html"><i class="fas fa-calendar-alt"></i> Lịch chiếu</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOVIE DETAIL -->
+  <section class="movie-detail">
+    <div class="detail-container">
+      <div class="detail-grid">
+        <!-- LEFT COLUMN -->
+        <div class="poster-column">
+          <div class="poster-large-section" id="poster-area"
+            data-trailer-url="https://www.youtube.com/embed/R2Xubj7lazE?si=rkivmJuqiPTts_kd">
+            <img src="/New folder/wicked.jpg" alt="Wicked Poster" />
+            <div class="play-overlay">
+              <div class="play-button">
+                <i class="fas fa-play"></i>
               </div>
-            </div>
-
-            <div class="action-buttons">
-              <button class="follow-btn">
-                <i class="fas fa-heart"></i> Theo dõi
-              </button>
             </div>
           </div>
 
-          <!-- RIGHT COLUMN -->
-          <div class="info-column">
-            <h1 class="movie-title">WICKED: PHẦN 2</h1>
-            <p class="movie-subtitle">The Epic Conclusion of Wicked</p>
-
-            <p class="movie-description">
-              Bộ phim chuyển thể từ sân khấu Broadway thành công nhất mọi thời
-              đại, hiện tượng điện ảnh toàn cầu năm 2024 nay chính thức đi đến
-              hồi kết hoành tráng, kịch tính và đầy cảm xúc trong
-              <strong>Wicked: Phần 2</strong>. <br /><br />
-              Chương cuối bắt đầu khi Elphaba và Glinda đã xa cách, mỗi người
-              đang sống với hậu quả từ những lựa chọn của riêng mình. Elphaba
-              giờ đây bị cả xứ Oz xem như Phù thủy độc ác phương Tây, trong khi
-              Glinda trở thành biểu tượng quyến rũ của Lòng tốt đối với toàn bộ
-              xứ Oz.
-              <br /><br />
-              Mọi thứ thay đổi khi một cô gái đến từ Kansas bất ngờ xuất hiện,
-              khiến cuộc sống của xứ Oz bị đảo lộn. Glinda và Elphaba buộc phải
-              cùng nhau đối mặt lần cuối – họ phải thật sự thấu hiểu nhau bằng
-              sự trung thực và đồng cảm, nếu muốn thay đổi vận mệnh của xứ sở
-              phép màu này.
-            </p>
-
-            <div class="info-divider"></div>
-
-            <div class="info-item">
-              <span class="info-label">Phân loại:</span>
-              <div class="info-value">
-                <span class="badge badge-green">C13</span> Phim cấm khán giả
-                dưới 13 tuổi
-              </div>
-            </div>
-
-            <div class="info-item">
-              <span class="info-label">Định dạng:</span>
-              <div class="info-value">
-                <span class="badge badge-green">2D</span>
-                <span class="badge badge-green">IMAX</span>
-              </div>
-            </div>
-
-            <div class="info-item">
-              <span class="info-label">Đạo diễn:</span>
-              <div class="info-value">Jon M. Chu</div>
-            </div>
-
-            <div class="info-item">
-              <span class="info-label">Diễn viên:</span>
-              <div class="info-value">
-                Ariana Grande, Cynthia Erivo, Michelle Yeoh
-              </div>
-            </div>
-
-            <div class="info-item">
-              <span class="info-label">Thể loại:</span>
-              <div class="info-value">Nhạc kịch, Kỳ ảo, Phiêu lưu</div>
-            </div>
-
-            <div class="info-item">
-              <span class="info-label">Khởi chiếu:</span>
-              <div class="info-value">21.11.2025</div>
-            </div>
-
-            <div class="info-item">
-              <span class="info-label">Ngôn ngữ:</span>
-              <div class="info-value">Phụ đề Tiếng Việt</div>
-            </div>
+          <div class="action-buttons">
+            <button class="follow-btn">
+              <i class="fas fa-heart"></i> Theo dõi
+            </button>
           </div>
         </div>
-      </div>
-    </section>
 
-    <!-- VIDEO MODAL -->
-    <div class="video-modal" id="trailerModal">
-      <div class="video-container">
-        <button class="close-video"><i class="fas fa-times"></i></button>
-        <div class="video-wrapper">
-          <iframe
-            id="trailerPlayer"
-            src=""
-            title="YouTube video player"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-          ></iframe>
+        <!-- RIGHT COLUMN -->
+        <div class="info-column">
+          <h1 class="movie-title">WICKED: PHẦN 2</h1>
+          <p class="movie-subtitle">The Epic Conclusion of Wicked</p>
+
+          <p class="movie-description">
+            Bộ phim chuyển thể từ sân khấu Broadway thành công nhất mọi thời
+            đại, hiện tượng điện ảnh toàn cầu năm 2024 nay chính thức đi đến
+            hồi kết hoành tráng, kịch tính và đầy cảm xúc trong
+            <strong>Wicked: Phần 2</strong>. <br /><br />
+            Chương cuối bắt đầu khi Elphaba và Glinda đã xa cách, mỗi người
+            đang sống với hậu quả từ những lựa chọn của riêng mình. Elphaba
+            giờ đây bị cả xứ Oz xem như Phù thủy độc ác phương Tây, trong khi
+            Glinda trở thành biểu tượng quyến rũ của Lòng tốt đối với toàn bộ
+            xứ Oz.
+            <br /><br />
+            Mọi thứ thay đổi khi một cô gái đến từ Kansas bất ngờ xuất hiện,
+            khiến cuộc sống của xứ Oz bị đảo lộn. Glinda và Elphaba buộc phải
+            cùng nhau đối mặt lần cuối – họ phải thật sự thấu hiểu nhau bằng
+            sự trung thực và đồng cảm, nếu muốn thay đổi vận mệnh của xứ sở
+            phép màu này.
+          </p>
+
+          <div class="info-divider"></div>
+
+          <div class="info-item">
+            <span class="info-label">Phân loại:</span>
+            <div class="info-value">
+              <span class="badge badge-green">C13</span> Phim cấm khán giả
+              dưới 13 tuổi
+            </div>
+          </div>
+
+          <div class="info-item">
+            <span class="info-label">Định dạng:</span>
+            <div class="info-value">
+              <span class="badge badge-green">2D</span>
+              <span class="badge badge-green">IMAX</span>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <span class="info-label">Đạo diễn:</span>
+            <div class="info-value">Jon M. Chu</div>
+          </div>
+
+          <div class="info-item">
+            <span class="info-label">Diễn viên:</span>
+            <div class="info-value">
+              Ariana Grande, Cynthia Erivo, Michelle Yeoh
+            </div>
+          </div>
+
+          <div class="info-item">
+            <span class="info-label">Thể loại:</span>
+            <div class="info-value">Nhạc kịch, Kỳ ảo, Phiêu lưu</div>
+          </div>
+
+          <div class="info-item">
+            <span class="info-label">Khởi chiếu:</span>
+            <div class="info-value">21.11.2025</div>
+          </div>
+
+          <div class="info-item">
+            <span class="info-label">Ngôn ngữ:</span>
+            <div class="info-value">Phụ đề Tiếng Việt</div>
+          </div>
         </div>
       </div>
     </div>
+  </section>
 
-    <!-- FOOTER -->
-    <section class="footer">
-      <div class="social">
-        <a href="https://facebook.com"><i class="fab fa-facebook-f"></i></a>
-        <a href="https://twitter.com"><i class="fab fa-twitter"></i></a>
-        <a href="https://instagram.com"><i class="fab fa-instagram"></i></a>
-        <a href="https://linkedin.com"><i class="fab fa-linkedin-in"></i></a>
+  <!-- VIDEO MODAL -->
+  <div class="video-modal" id="trailerModal">
+    <div class="video-container">
+      <button class="close-video"><i class="fas fa-times"></i></button>
+      <div class="video-wrapper">
+        <iframe id="trailerPlayer" src="" title="YouTube video player" frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen></iframe>
       </div>
-      <div class="footer-infor">
-        <p>Địa chỉ: Số 3 Cầu Giấy, Hà Nội</p>
-        <p>Liên hệ: 123456789</p>
-      </div>
-      <div class="footer-bottom">
-        <p>&copy; 2025 UTC Cinema. All Rights Reserved.</p>
-        <p>Created by <strong>UTC Students</strong></p>
-      </div>
-    </section>
+    </div>
+  </div>
 
-    <!-- Scripts -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="detail.js"></script>
-  </body>
+  <!-- FOOTER -->
+  <section class="footer">
+    <div class="social">
+      <a href="https://facebook.com"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://twitter.com"><i class="fab fa-twitter"></i></a>
+      <a href="https://instagram.com"><i class="fab fa-instagram"></i></a>
+      <a href="https://linkedin.com"><i class="fab fa-linkedin-in"></i></a>
+    </div>
+    <div class="footer-infor">
+      <p>Địa chỉ: Số 3 Cầu Giấy, Hà Nội</p>
+      <p>Liên hệ: 123456789</p>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 UTC Cinema. All Rights Reserved.</p>
+      <p>Created by <strong>UTC Students</strong></p>
+    </div>
+  </section>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="detail.js"></script>
+</body>
+
 </html>

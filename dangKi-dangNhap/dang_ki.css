@@ -6,7 +6,7 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    /* 🎨 Lấy nền tối từ menu.css */
+    /* 🎨 Lấy nền tối từ index.css */
     background-color: #1a1a1a;
     color: white;
 }
@@ -45,7 +45,7 @@ body {
     top: -10px;
     left: 15px;
     font-size: 14px;
-    /* 🎨 Màu xanh từ menu.css */
+    /* 🎨 Màu xanh từ index.css */
     color: #0073cf;
     font-weight: 600;
     background: #2a2a2a;
@@ -95,7 +95,7 @@ body {
 .submit {
     width: 100%;
     padding: 15px;
-    /* 🎨 Nút màu xanh từ menu.css */
+    /* 🎨 Nút màu xanh từ index.css */
     background-color: #0073cf;
     color: #fff;
     border: none;
